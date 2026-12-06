@@ -1,0 +1,56 @@
+import {
+  ArrowUpDown,
+  FileCheck2,
+  FileEdit,
+  FileImage,
+  FileOutput,
+  FileSpreadsheet,
+  FileText,
+  Hash,
+  Image,
+  Layers,
+  Lock,
+  Minimize2,
+  MonitorPlay,
+  PenTool,
+  Presentation,
+  RotateCw,
+  ScanText,
+  Scissors,
+  Stamp,
+  Table2,
+  Trash2,
+  Unlock,
+  Wrench,
+} from 'lucide-react';
+
+const ICON_MAP: Record<string, typeof FileText> = {
+  Layers,
+  Scissors,
+  Minimize2,
+  PenTool,
+  FileText,
+  FileCheck2,
+  Presentation,
+  MonitorPlay,
+  Table2,
+  FileSpreadsheet,
+  Image,
+  FileImage,
+  RotateCw,
+  ArrowUpDown,
+  FileOutput,
+  Trash2,
+  Stamp,
+  Hash,
+  FileEdit,
+  Lock,
+  Unlock,
+  Wrench,
+  ScanText,
+};
+
+export function ToolIcon({ name, className = 'w-5 h-5' }: { name: string; className?: string }) {
+  const Icon = ICON_MAP[name] || FileText;
+  return <Icon className={className} aria-hidden="true" />;
+}

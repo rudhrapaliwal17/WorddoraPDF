@@ -1,0 +1,6 @@
+{
+  "name": "WordDora PDF",
+  "description": "Free-first, privacy-focused online PDF tools with real document conversions, Supabase email/password accounts, and owner admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
